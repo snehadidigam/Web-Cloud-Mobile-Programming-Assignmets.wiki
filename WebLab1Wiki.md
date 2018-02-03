@@ -26,5 +26,9 @@ MY HOME PAGE
 
 ![view](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/view.PNG)
 
+* User can Enroll to Course here and the page displays the Success Information and the number of available seats is also 
+updated 
 
+![view2](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/view2.PNG)
 
+![success](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/success.PNG)
