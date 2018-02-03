@@ -12,4 +12,19 @@ MY HOME PAGE
 
 ![main2](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/main2.png)
 
+* On selecting the desired combination it will navigate to the below page
+* The list of available courses, course description, credit hours, location, Time and Seats information
+
+![select1](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/select1.PNG)
+
+* Another combination
+
+![select2](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/select2.PNG)
+
+* When clicked on View, it will navigate to the Professor Profile which lists courses, course description, credit hours, location, Time and Seats information, Rating and Reviews by other Students
+
+
+![view](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/view.PNG)
+
+
 
