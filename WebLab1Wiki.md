@@ -32,3 +32,6 @@ updated
 ![view2](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/view2.PNG)
 
 ![success](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/documentation/success.PNG)
+
+* Student also has an option to read the reviews submitted by other Students from Professor profile
+
