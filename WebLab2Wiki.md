@@ -1,10 +1,10 @@
 Welcome to the Web-Cloud-Mobile-Programming-Assignments Web-Lab1-Wiki!
-### sneha didigam
-### ID: 13
-### Web Lab 2
+## sneha didigam
+## ID: 13
+## Web Lab 2
 
 
-### NEWS-API
+> ### NEWS-API
 
 My APPLICATION INCLUDES:
 * REGISTER PAGE
@@ -57,3 +57,7 @@ The curl results of my search :
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/curl.PNG)
 
 
+
+
+
+> ### TIC-TAC-TOE
