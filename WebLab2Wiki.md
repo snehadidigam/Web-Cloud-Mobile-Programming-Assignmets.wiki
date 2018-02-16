@@ -61,3 +61,25 @@ The curl results of my search :
 
 
 > ### TIC-TAC-TOE
+
+My Game is for 2 players
+
+It is the game developed in Angular js
+
+Home page: 
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/TicTacToe/documentation/tictactoe.PNG)
+
+After playing the game:
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/TicTacToe/documentation/t2.PNG)
+
+After finishing the game the result is alerted to the user
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/TicTacToe/documentation/t3.PNG)
+
+https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/TicTacToe/documentation/result.PNG
+
+on clicking "Ok" will navigate to the game again.
+ 
+
