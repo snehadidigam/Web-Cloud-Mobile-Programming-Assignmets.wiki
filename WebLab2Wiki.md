@@ -4,7 +4,7 @@ Welcome to the Web-Cloud-Mobile-Programming-Assignments Web-Lab1-Wiki!
 ### Web Lab 2
 
 
->NEWS-API
+# NEWS-API
 
 My APPLICATION INCLUDES:
 * REGISTER PAGE
