@@ -48,5 +48,12 @@ My search results the top 10 results include:
 
 On clicking the HOME button navigates to the Search page again.
 
+On clicking on image or url will redirect the page to the full article:
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/article.PNG)
+
+The curl results of my search :
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/curl.PNG)
 
 
