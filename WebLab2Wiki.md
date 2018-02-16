@@ -1,7 +1,7 @@
 Welcome to the Web-Cloud-Mobile-Programming-Assignments Web-Lab1-Wiki!
 ### sneha didigam
 ### ID: 13
-### Web Lab 1
+### Web Lab 2
 
 
 ### NEWS-API
@@ -27,3 +27,26 @@ My Login page looks like the following, includes
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/login.PNG)
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/login2.PNG)
+
+
+After successful login, My application navigates to the search page :
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/search.PNG)
+
+In the search bar, User can search for topics.
+
+My search results the top 10 results include:
+* Article Title
+* Author
+* Description
+* Article URL
+* Image
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/result1.PNG)
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/result2.PNG)
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment2/newsapi/documentation/result3.PNG)
+
+On clicking the HOME button navigates to the Search page again.
+
+
+
