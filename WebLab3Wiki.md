@@ -39,3 +39,14 @@ Another search result:
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Y6.PNG)
 
+
+
+
+# TWITTER-API
+
+For this app, we need to create an app on Twitter in the developer console
+* Enable the keys and Access tokens
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Ytweet.PNG)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Tkey.PNG)
