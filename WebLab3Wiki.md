@@ -29,6 +29,10 @@ Results are:
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Y3.PNG)
 
+A user can hit play and pause the videos:
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Y4.PNG)
+
 Another search result:
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Y5.PNG)
