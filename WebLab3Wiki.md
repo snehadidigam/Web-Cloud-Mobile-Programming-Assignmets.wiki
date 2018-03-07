@@ -21,7 +21,7 @@ The home page of my application looks like:
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Y1.PNG)
 
-There are search bar and button, User can search for any keyword and hit the search button. The top 100 results are retrieved.
+There are search bar and button, User can search for any keyword and hit the search button. The top 10 results are retrieved.
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Y2.PNG)
 
