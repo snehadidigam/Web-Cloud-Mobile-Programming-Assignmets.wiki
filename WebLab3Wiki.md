@@ -50,3 +50,7 @@ For this app, we need to create an app on Twitter in the developer console
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Ytweet.PNG)
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/Tkey.PNG)
+
+Below is the screenshot of my response twitter data visualized
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/Assignment3/documentation/TimageRes.png)
