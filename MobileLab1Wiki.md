@@ -63,3 +63,5 @@ After entering login information on Facebook We can login to our application
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/fb4.PNG)
 
+On clicking “Continue” will allow to use Android Application. 
+
