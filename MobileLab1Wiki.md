@@ -48,3 +48,18 @@ Following is the screenshot of "SET PASSWORD" page
 After successful login, it takes the User to Index Page
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/home.PNG)
+
+A user can choose "Login through Facebook" option from Sign in page
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/login.PNG)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/fb1.PNG)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/fb2.PNG)
+
+After entering login information on Facebook We can login to our application
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/fb3.PNG)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment1/documentation/fb4.PNG)
+
