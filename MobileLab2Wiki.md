@@ -28,7 +28,7 @@ Following is the screenshot of my Face detection application
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/1.jpeg)
 
-If User selects "Gallery" option: 
+# If User selects "Gallery" option: 
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/2.jpeg)
 
@@ -38,6 +38,16 @@ If User selects "Gallery" option:
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/5.jpeg)
 
+
+# If User selects "Gallery" option: 
+
 Following is the link to a video of my app:
 
 https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/WhatsApp%20Video%202018-04-25%20at%204.36.52%20PM.mp4
+
+
+Following are the screenshots of my camera option scanned images:
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/v1.PNG)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/v2.PNG)
