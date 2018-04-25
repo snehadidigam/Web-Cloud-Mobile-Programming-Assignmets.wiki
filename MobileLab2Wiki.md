@@ -4,7 +4,7 @@ Welcome to the Web-Cloud-Mobile-Programming-Assignments MobileLab2-Wiki!
 ### ID: 13
 ### Mobile Programming Lab Assignment 2
 
-PART 1: STEP COUNTER
+# PART 1: STEP COUNTER
 
 Following are the screenshots of my Step Counter Application,
 
@@ -20,5 +20,24 @@ Following is the picture of my java code:
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/StepCounter/code.PNG)
 
+# PART 1: FACE DETECTION
 
-![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/WhatsApp%20Video%202018-04-25%20at%204.36.52%20PM.mp4)
+Following is the screenshot of my Face detection application
+* User can choose a picture from gallery
+* User can scan images using Camera
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/1.jpeg)
+
+If User selects "Gallery" option: 
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/2.jpeg)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/3.jpeg)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/4.jpeg)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/5.jpeg)
+
+Following is the link to a video of my app:
+
+https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/WhatsApp%20Video%202018-04-25%20at%204.36.52%20PM.mp4
