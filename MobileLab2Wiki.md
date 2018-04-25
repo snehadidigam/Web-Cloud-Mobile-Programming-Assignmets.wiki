@@ -13,3 +13,9 @@ Following are the screenshots of my Step Counter Application,
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/StepCounter/WhatsApp%20Image%202018-04-25%20at%2012.33.42%20PM%20(3).jpeg)
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/StepCounter/WhatsApp%20Image%202018-04-25%20at%2012.33.42%20PM%20(1).jpeg)
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/StepCounter/WhatsApp%20Image%202018-04-25%20at%2012.33.42%20PM.jpeg)
+
+Following is the picture of my java code:
+
+![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/StepCounter/code.PNG)
