@@ -51,3 +51,7 @@ Following are the screenshots of my camera option scanned images:
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/v1.PNG)
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment2/documentation/FaceDetect/v2.PNG)
+
+References:
+
+https://github.com/betri28/FaceDetectCamera
