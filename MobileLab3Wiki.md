@@ -51,3 +51,11 @@ Following are the screenshots to implement #PRONOUNCE WORDS
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment3/documentation/text%20to%20speech/4.jpeg)
 
 ![](https://github.com/snehadidigam/Web-Cloud-Mobile-Programming-Assignmets/blob/master/MobileAssignment3/documentation/text%20to%20speech/5.jpeg)
+
+Thus, we integrated:
+1.	Speech to text
+2.	Text to speech
+3.	SQLite
+in a mobile android application.
+
+
